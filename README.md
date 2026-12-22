@@ -7,7 +7,6 @@ I study how machine learning models fail in security settings, mainly through im
 
 ## Research
 
-- **Chest X-ray steganalysis** (ongoing): testing whether a detector trained on one X-ray view still works on another.
 - **Interests:** ML security and robustness, multimedia forensics, applied cryptography.
 
 ## Security
